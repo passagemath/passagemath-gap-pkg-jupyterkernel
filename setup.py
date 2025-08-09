@@ -41,6 +41,9 @@ setuptools.setup(
     scripts=['bin/jupyter-kernel-gap'],
     zip_safe=False,
     # Require notebook>=5.3 for automatically enabling the nbextension
-    install_requires=['notebook>=5.3'],
+    install_requires=[
+        'notebook>=5.3',
+        'passagemath-gap',
+    ],
     packages=[],
 )
