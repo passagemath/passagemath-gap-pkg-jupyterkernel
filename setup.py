@@ -15,7 +15,7 @@ class bdist_egg_disabled(bdist_egg):
 
 setuptools.setup(
     name="passagemath-gap-pkg-jupyterkernel",
-    version="1.5.1.0",  # suffix .0 for this fork
+    version="1.5.1.1",  # suffix .1 for this fork
     include_package_data=True,
     cmdclass={
         "bdist_egg": bdist_egg_disabled,
