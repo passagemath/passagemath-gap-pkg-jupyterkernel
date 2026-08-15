@@ -41,8 +41,11 @@ setuptools.setup(
     scripts=['bin/jupyter-kernel-gap'],
     zip_safe=False,
     # Require notebook>=5.3 for automatically enabling the nbextension
+    # Require argon2-cffi-bindings to avoid failure on 3.14t trying to build earlier versions
+    # - https://github.com/passagemath/passagemath/pull/2608#issuecomment-5300410289
     install_requires=[
         'notebook>=5.3',
+        'argon2-cffi-bindings>=25.1.0',
         'passagemath-gap',
     ],
     packages=[],
